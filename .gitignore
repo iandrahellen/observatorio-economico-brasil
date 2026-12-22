@@ -1,0 +1,35 @@
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+credentials
+.aws/
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Dados locais e arquivos exportados
+*.csv
+*.parquet
+*.json
+
+# Configurações locais
+.vscode/
+.idea/
