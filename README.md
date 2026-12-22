@@ -27,20 +27,20 @@ Período analisado: 2020 a 2026, conforme disponibilidade das séries consultada
 
 ## 🏗️ Arquitetura do projeto
 
-
+```mermaid
 flowchart TD
-    A["Banco Central do Brasil<br/>API SGS"]
-    B["AWS Lambda<br/>Python - Ingestão"]
-    C[("Amazon S3<br/>Bronze - JSON")]
-    D["AWS Glue Job 1<br/>PySpark"]
-    E[("Amazon S3<br/>Silver - Parquet")]
-    F["AWS Glue Job 2<br/>PySpark"]
-    G[("Amazon S3<br/>Gold - Parquet")]
+    A["Banco Central do Brasil - API SGS"]
+    B["AWS Lambda - Python"]
+    C[("Amazon S3 - Bronze - JSON")]
+    D["AWS Glue Job 1 - PySpark"]
+    E[("Amazon S3 - Silver - Parquet")]
+    F["AWS Glue Job 2 - PySpark"]
+    G[("Amazon S3 - Gold - Parquet")]
     H["AWS Glue Data Catalog"]
-    I[("Amazon Athena<br/>Consultas SQL")]
+    I[("Amazon Athena - Consultas SQL")]
 
     J["Amazon EventBridge Scheduler"]
-    K["Amazon CloudWatch<br/>Logs e monitoramento"]
+    K["Amazon CloudWatch - Logs e monitoramento"]
 
     A --> B
     B --> C
@@ -54,6 +54,7 @@ flowchart TD
     J -.->|Agenda ingestão| B
     J -.->|Agenda Bronze para Silver| D
     B -.->|Logs e erros| K
+```
 
 
 ## ☁️ Tecnologias e serviços
