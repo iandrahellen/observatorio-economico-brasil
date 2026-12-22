@@ -55,7 +55,16 @@ flowchart TD
     J -.->|Agenda Bronze para Silver| D
     B -.->|Logs e erros| K
 ```
+## 📸 Evidências do projeto
 
+### Camada Bronze — Dados brutos em JSON
+![Camada Bronze](docs/images/s3_bronze.png)
+
+### Camada Silver — Dados tratados em Parquet
+![Camada Silver](docs/images/s3_silver.png)
+
+### Camada Gold — Indicadores consolidados em Parquet
+![Camada Gold](docs/images/s3_gold.png)
 
 ## ☁️ Tecnologias e serviços
 
